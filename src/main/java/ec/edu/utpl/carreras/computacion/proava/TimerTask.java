@@ -1,11 +1,10 @@
 package ec.edu.utpl.carreras.computacion.proava;
 
-public class TimerTask extends Thread {
+public class TimerTask implements Runnable{
     private final String name;
     private int seconds;
 
     public TimerTask(String name, int seconds) {
-        super(name);
         this.name = name;
         this.seconds = seconds;
     }
