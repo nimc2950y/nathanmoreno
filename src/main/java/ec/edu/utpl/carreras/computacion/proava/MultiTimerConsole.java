@@ -7,10 +7,10 @@ public class MultiTimerConsole {
     public static void main(String[] args) {
         // TimerTask NO se modifica — se usa tal como está
         TimerTask timerA = new TimerTask("Temporizador A", 8);
-        TimerTask timerB = new TimerTask("Temporizador B", 5);     TimerTask timerC = new TimerTask("Temporizador C", 3);
+        TimerTask timerB = new TimerTask("Temporizador B", 5);
+        TimerTask timerC = new TimerTask("Temporizador C", 3);
 
-        // Lambda: () -> expresión  — implementa Runnable en línea
-        new Thread(() -> timerA.run(), "Hilo-A").start();
+        // Lambda: () -> expresión  — implementa Runnable en líne
         new Thread(() -> timerB.run(), "Hilo-B").start();
         new Thread(() -> timerC.run(), "Hilo-C").start();
 
